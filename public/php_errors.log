@@ -1,0 +1,20 @@
+[15-Apr-2026 08:53:04 America/Lima] PHP Warning:  require_once(../app/config/routes.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 7
+[15-Apr-2026 08:53:04 America/Lima] PHP Fatal error:  require_once(): Failed opening required '../app/config/routes.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 7
+[15-Apr-2026 08:57:15 America/Lima] PHP Warning:  require_once(../app/...): failed to open stream: Permission denied in E:\phpweb\secure\payment\public\index.php on line 3
+[15-Apr-2026 08:57:15 America/Lima] PHP Fatal error:  require_once(): Failed opening required '../app/...' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 3
+[15-Apr-2026 08:57:43 America/Lima] PHP Warning:  require_once(E:\phpweb\secure\payment/app/config/routes.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 08:57:43 America/Lima] PHP Fatal error:  require_once(): Failed opening required 'E:\phpweb\secure\payment/app/config/routes.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 09:00:07 America/Lima] PHP Warning:  require_once(E:\phpweb\secure\payment/app/config/router.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 09:00:07 America/Lima] PHP Fatal error:  require_once(): Failed opening required 'E:\phpweb\secure\payment/app/config/router.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 09:00:13 America/Lima] PHP Warning:  require_once(E:\phpweb\secure\payment/app/config/router.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 09:00:13 America/Lima] PHP Fatal error:  require_once(): Failed opening required 'E:\phpweb\secure\payment/app/config/router.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 8
+[15-Apr-2026 09:00:42 America/Lima] PHP Warning:  require_once(E:\phpweb\secure\payment/app/config/apps.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 7
+[15-Apr-2026 09:00:42 America/Lima] PHP Fatal error:  require_once(): Failed opening required 'E:\phpweb\secure\payment/app/config/apps.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 7
+[15-Apr-2026 09:00:48 America/Lima] PHP Warning:  require_once(E:\phpweb\secure\payment/app/helpers/Loaders.php): failed to open stream: No such file or directory in E:\phpweb\secure\payment\public\index.php on line 6
+[15-Apr-2026 09:00:48 America/Lima] PHP Fatal error:  require_once(): Failed opening required 'E:\phpweb\secure\payment/app/helpers/Loaders.php' (include_path='.;C:\php\pear') in E:\phpweb\secure\payment\public\index.php on line 6
+[15-Apr-2026 09:02:30 America/Lima] PHP Parse error:  syntax error, unexpected '?' in E:\phpweb\secure\payment\views\layouts\auth.php on line 5
+[15-Apr-2026 09:02:37 America/Lima] PHP Parse error:  syntax error, unexpected '?' in E:\phpweb\secure\payment\views\layouts\auth.php on line 5
+[15-Apr-2026 09:02:56 America/Lima] PHP Parse error:  syntax error, unexpected '?' in E:\phpweb\secure\payment\views\layouts\auth.php on line 5
+[15-Apr-2026 10:28:45 America/Lima] PHP Notice:  Undefined index: PATH_INFO in E:\phpweb\secure\payment\app\config\routes.php on line 10
+[15-Apr-2026 11:51:30 America/Lima] PHP Notice:  Undefined index: route in E:\phpweb\secure\payment\app\config\routes.php on line 48
+[15-Apr-2026 11:51:39 America/Lima] PHP Notice:  Undefined index: route in E:\phpweb\secure\payment\app\config\routes.php on line 48

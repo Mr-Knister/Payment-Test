@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Base del proyecto
+RewriteBase /Payment/public/
+
+# Si NO es archivo real
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirigir todo a index.php
+RewriteRule ^ index.php [QSA,L]
